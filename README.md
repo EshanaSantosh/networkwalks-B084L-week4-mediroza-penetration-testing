@@ -34,12 +34,7 @@ This repository documents my end-to-end black-box penetration test of Mediroza G
 - 🔹 Bypassed authentication with `admin' --` and no valid password.
 - 🔹 Downloaded all 3 patient lab reports from the compromised portal.
 
-### 📸 Screenshots
 
-| | |
-|---|---|
-| ![robots.txt recon](screenshots/m1_initial_access/01_robots_txt_output.png) | ![Login page](screenshots/m1_initial_access/02_login_page.png) |
-| ![SQL injection error](screenshots/m1_initial_access/05_sqli_syntax_error.png) | ![Login bypass success](screenshots/m1_initial_access/06_login_bypass_success.png) |
 
 ---
 
@@ -53,12 +48,7 @@ This repository documents my end-to-end black-box penetration test of Mediroza G
 - 🔹 Successfully recovered report 3's password: `!@#$%^&`.
 - 🔹 Decrypted report 3 with `qpdf` for clean metadata analysis.
 
-### 📸 Screenshots
 
-| | |
-|---|---|
-| ![Hash generation](screenshots/m2_encryption_crack/08_hash_report1.png) | ![Crack success report 1](screenshots/m2_encryption_crack/11_crack_report1_success.png) |
-| ![Built-in list exhausted](screenshots/m2_encryption_crack/13_crack_report3_builtin_failed.png) | ![Custom wordlist success](screenshots/m2_encryption_crack/14_crack_report3_custom_wordlist_success.png) |
 
 ---
 
@@ -73,12 +63,7 @@ This repository documents my end-to-end black-box penetration test of Mediroza G
 - 🔹 Extracted staff salaries (30 employees) and shareholder equity data (10 shareholders).
 - 🔹 Traced the metadata clue back to IT Systems Administrator Jameel Malik in the staff table.
 
-### 📸 Screenshots
 
-| | |
-|---|---|
-| ![exiftool metadata](screenshots/m3_deep_recon/19_exiftool_output.png) | ![Directory listing](screenshots/m3_deep_recon/20_old_directory_listing.png) |
-| ![SQL backup content](screenshots/m3_deep_recon/21_sql_backup_file_content.png) | ![wget download](screenshots/m3_deep_recon/21_wget_download_terminal.png) |
 
 ---
 
