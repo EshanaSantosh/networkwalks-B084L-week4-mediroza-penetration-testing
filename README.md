@@ -71,7 +71,7 @@ This repository documents my end-to-end black-box penetration test of Mediroza G
 
 **Objective:** Write a professional penetration testing report for the client.
 
-📄 **[View the full report →](Mediroza_Pentest_Report.docx)**
+📄 **[View the full report →](Mediroza_Pentest_Report.docx.docx)**
 
 The report follows a professional structure:
 
