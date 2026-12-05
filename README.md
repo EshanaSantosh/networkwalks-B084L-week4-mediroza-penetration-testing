@@ -82,7 +82,7 @@ The report follows a professional structure:
 
 **Findings Summary**
 
-| # | Vulnerability | Risk |
+| No. | Vulnerability | Risk |
 |---|---|---|
 | 1 | Username enumeration | 🟡 Medium |
 | 2 | SQL injection / authentication bypass | 🔴 Critical |
